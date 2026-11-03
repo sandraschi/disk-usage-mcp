@@ -1,0 +1,27 @@
+INFO:     Started server process [185252]
+INFO:     Waiting for application startup.
+2026-10-30 17:12:43,112 [INFO] mcp.server.streamable_http_manager: StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:11114 (Press CTRL+C to quit)
+2026-10-30 17:13:06,745 [WARNING] disk_usage_mcp.services.bc_crossconnect: BC status probe failed: Client failed to connect: All connection attempts failed
+2026-10-30 17:13:08,173 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/health "HTTP/1.1 200 OK"
+2026-10-30 17:13:16,552 [WARNING] disk_usage_mcp.services.bc_crossconnect: BC status probe failed: Client failed to connect: All connection attempts failed
+2026-10-30 17:13:17,118 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/health "HTTP/1.1 200 OK"
+2026-10-30 17:13:25,844 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/auth/status "HTTP/1.1 200 OK"
+2026-10-30 17:13:26,870 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/auth/status "HTTP/1.1 200 OK"
+2026-10-30 17:13:28,893 [WARNING] disk_usage_mcp.services.bc_crossconnect: BC status probe failed: Client failed to connect: All connection attempts failed
+2026-10-30 17:13:29,343 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/health "HTTP/1.1 200 OK"
+2026-10-30 17:13:37,463 [WARNING] disk_usage_mcp.services.bc_crossconnect: BC status probe failed: Client failed to connect: All connection attempts failed
+2026-10-30 17:13:37,967 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/health "HTTP/1.1 200 OK"
+2026-10-30 17:13:45,678 [WARNING] disk_usage_mcp.services.bc_crossconnect: BC status probe failed: Client failed to connect: All connection attempts failed
+2026-10-30 17:13:46,223 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/health "HTTP/1.1 200 OK"
+2026-10-30 17:13:53,993 [WARNING] disk_usage_mcp.services.bc_crossconnect: BC status probe failed: Client failed to connect: All connection attempts failed
+2026-10-30 17:13:54,769 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/health "HTTP/1.1 200 OK"
+2026-10-30 17:15:15,760 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/auth/status "HTTP/1.1 200 OK"
+2026-10-30 17:15:16,303 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/auth/status "HTTP/1.1 200 OK"
+2026-10-30 17:15:17,258 [WARNING] disk_usage_mcp.services.bc_crossconnect: BC status probe failed: Client failed to connect: All connection attempts failed
+2026-10-30 17:15:17,703 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/health "HTTP/1.1 200 OK"
+2026-10-30 17:15:25,274 [WARNING] disk_usage_mcp.services.bc_crossconnect: BC status probe failed: Client failed to connect: All connection attempts failed
+2026-10-30 17:15:25,740 [INFO] httpx: HTTP Request: GET http://127.0.0.1:11972/api/health "HTTP/1.1 200 OK"
+2026-11-01 15:29:53,254 [WARNING] disk_usage_mcp.services.bc_crossconnect: BC status probe failed: Client failed to connect: All connection attempts failed
+2026-11-01 15:30:07,155 [WARNING] disk_usage_mcp.services.bc_crossconnect: BC status probe failed: Client failed to connect: All connection attempts failed
